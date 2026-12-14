@@ -1,0 +1,8 @@
+{
+  "name": "Solex Global",
+  "description": "Minimalist architectural chandeliers, bespoke crystal and solid-brass luminaires, and precision electrical engineering by Solex Global.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
